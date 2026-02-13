@@ -1,0 +1,52 @@
+# ----------------------------------------------------------------------
+# 1. C/C++ Build Artifacts (File rác khi biên dịch)
+# ----------------------------------------------------------------------
+# File object (sinh ra trước khi link)
+*.o
+*.obj
+
+# File thực thi (Executable)
+# Mặc định gcc output
+a.out
+# Nếu compile trên Windows hoặc dùng extension này
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Thư mục chứa file build (nếu tuân thủ cấu trúc bin/ build/)
+bin/
+build/
+obj/
+debug/
+release/
+
+# ----------------------------------------------------------------------
+# 2. Editor & IDE
+# ----------------------------------------------------------------------
+# Sublime Text
+# Workspace chứa trạng thái cá nhân (file đang mở, vị trí con trỏ...)
+*.sublime-workspace
+
+# VS Code
+.vscode/
+
+# Vim/Emacs
+*~
+*.swp
+*.swo
+
+# ----------------------------------------------------------------------
+# 3. OS System Files
+# ----------------------------------------------------------------------
+# Linux
+.directory
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
