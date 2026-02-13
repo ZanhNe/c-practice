@@ -21,12 +21,6 @@ obj/
 debug/
 release/
 
-# ----------------------------------------------------------------------
-# 2. Editor & IDE
-# ----------------------------------------------------------------------
-# Sublime Text
-# Workspace chứa trạng thái cá nhân (file đang mở, vị trí con trỏ...)
-*.sublime-workspace
 
 # VS Code
 .vscode/
@@ -35,18 +29,3 @@ release/
 *~
 *.swp
 *.swo
-
-# ----------------------------------------------------------------------
-# 3. OS System Files
-# ----------------------------------------------------------------------
-# Linux
-.directory
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Windows
-Thumbs.db
-Desktop.ini
